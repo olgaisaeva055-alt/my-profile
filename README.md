@@ -1,1 +1,1 @@
-<img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/Twitter_Logo_Blue.svg" width="16" height="16">
+<img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/Twitter_Verified_Badge.svg" width="16" height="16">
